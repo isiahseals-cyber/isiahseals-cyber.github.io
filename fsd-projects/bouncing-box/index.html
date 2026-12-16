@@ -69,8 +69,14 @@
         //////////////////////////////////////////////////////////////////
 
         // TODO 2 - Variable declarations
+       var positionX = 0
+        variableName = variableName + 10; // Adds 10 to variableName
 
+variableName += 10; // Increases variableName by 10
+variableName = variableName + 1; // Adds 1 to variableName
 
+variableName++; // Increases variableName by 1
+positionX = positionX + speed;
 
 
 
@@ -80,8 +86,9 @@
          * If the box drifts off the screen, turn it around!
          */
         function update() {
-
-        
+        moveBoxTo(200); // Moves box to x-position 200
+        moveBoxTo(boardWidth); // Moves box to right edge
+      
 
           
         }
@@ -94,8 +101,8 @@
          * - move the box to the left side of the screen.
          */
         function handleBoxClick() {
-
-
+       positionX = 0
+        
 
 
         }
